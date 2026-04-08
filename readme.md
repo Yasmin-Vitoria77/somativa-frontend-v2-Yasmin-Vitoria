@@ -23,4 +23,4 @@ O projeto foi organizado seguindo boas práticas de mercado:
 
 ## 👨‍💻 Autor
 Yasmin Vitória do Nascimento Ramos
-[Seu LinkedIn ou GitHub]
+Yasmin-Vitoria77 (https://github.com/Yasmin-Vitoria77)
